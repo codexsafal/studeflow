@@ -1,0 +1,7 @@
+{
+  "name": "StudeFlow - Student Manager",
+  "description": "A smart document and note organizer for students featuring AI-powered summarization, Q&A, and subject categorization with full offline support.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
